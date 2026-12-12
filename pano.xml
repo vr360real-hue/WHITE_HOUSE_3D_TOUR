@@ -1,0 +1,1539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="17926" appversion="6.1.5" start="node14">
+  <panorama hideabout="1" id="node1">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="-90.1564" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:33" tags="ВАЙТ ХАУС" latitude="51.73209348" longitude="55.14154635" heading="17.5" source="" comment="" copyright="" info="" nodeid="node1" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.933495" y_floorplan_percent="62.145" x="0.505543" x_floorplan_percent="62.3941"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node2}" distance="1.44695" description="" id="Point01" target="$fwd" pan="181.049" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node43}" distance="1.4616" description="" id="Point02" target="$fwd" pan="-88.8035" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node6}" distance="2.06736" description="" id="Point03" target="$fwd" pan="90.712" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node2">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-179.019" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:33" tags="ВАЙТ ХАУС" latitude="51.73208100" longitude="55.14154040" heading="17.5" source="" comment="" copyright="" info="" nodeid="node2" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.972118" y_floorplan_percent="64.7163" x="0.494127" x_floorplan_percent="60.9852"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node1}" distance="1.44695" description="" id="Point01" target="$fwd" pan="1.04929" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node3}" distance="1.98999" description="" id="Point02" target="$fwd" pan="91.3098" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node3">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.58" fovmode="0">
+      <start fov="106.335" projection="4" pan="90.3125" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:34" tags="ВАЙТ ХАУС" latitude="51.73208599" longitude="55.14151265" heading="-72.58" source="" comment="" copyright="" info="" nodeid="node3" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.956669" y_floorplan_percent="63.6878" x="0.440912" x_floorplan_percent="54.4174"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node2}" distance="1.98999" description="" id="Point01" target="$fwd" pan="-178.77" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node4}" distance="2.10001" description="" id="Point02" target="$fwd" pan="0.868906" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node4">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="179.201" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:35" tags="ВАЙТ ХАУС" latitude="51.73209137" longitude="55.14148342" heading="17.5" source="" comment="" copyright="" info="" nodeid="node4" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.940018" y_floorplan_percent="62.5793" x="0.384865" x_floorplan_percent="47.5"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node3}" distance="2.10001" description="" id="Point01" target="$fwd" pan="-89.0511" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node5}" distance="1.42642" description="" id="Point02" target="$fwd" pan="166.105" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node5">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="27.69" fovmode="0">
+      <start fov="106.335" projection="4" pan="7.17462" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:36" tags="ВАЙТ ХАУС" latitude="51.73208042" longitude="55.14147263" heading="27.69" source="" comment="" copyright="" info="" nodeid="node5" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.973921" y_floorplan_percent="64.8363" x="0.36418" x_floorplan_percent="44.947"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node4}" distance="1.42642" description="" id="Point01" target="$fwd" pan="-3.70528" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node6">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.66" fovmode="0">
+      <start fov="110.933" projection="4" pan="0" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:37" tags="ВАЙТ ХАУС" latitude="51.73209885" longitude="55.14151761" heading="107.66" source="" comment="" copyright="" info="" nodeid="node6" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.916843" y_floorplan_percent="61.0365" x="0.450439" x_floorplan_percent="55.5932"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node1}" distance="2.06736" description="" id="Point01" target="$fwd" pan="0.872048" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node7}" distance="1.52279" description="" id="Point02" target="$fwd" pan="91.2954" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node7">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="197.69" fovmode="0">
+      <start fov="106.335" projection="4" pan="-177.584" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:37" tags="ВАЙТ ХАУС" latitude="51.73211199" longitude="55.14152384" heading="197.69" source="" comment="" copyright="" info="" nodeid="node7" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.87616" y_floorplan_percent="58.3281" x="0.46237" x_floorplan_percent="57.0657"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node6}" distance="1.52279" description="" id="Point01" target="$fwd" pan="361.325" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node9}" distance="0.682059" description="" id="Point02" target="$fwd" pan="181.147" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node8}" distance="1.17023" description="" id="Point03" target="$fwd" pan="91.6381" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node8">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="197.51" fovmode="0">
+      <start fov="120" projection="4" pan="90.7639" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:38" tags="ВАЙТ ХАУС" latitude="51.73210908" longitude="55.14154017" heading="197.51" source="" comment="" copyright="" info="" nodeid="node8" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.885172" y_floorplan_percent="58.9281" x="0.493698" x_floorplan_percent="60.9322"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node7}" distance="1.17023" description="" id="Point01" target="$fwd" pan="271.458" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node9">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="98.3008" projection="4" pan="0" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:39" tags="ВАЙТ ХАУС" latitude="51.73211787" longitude="55.14152666" heading="17.5" source="" comment="" copyright="" info="" nodeid="node9" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.857964" y_floorplan_percent="57.1167" x="0.467777" x_floorplan_percent="57.7331"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node7}" distance="0.682059" description="" id="Point01" target="$fwd" pan="180.957" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node14}" distance="2.02167" description="" id="Point02" target="$fwd" pan="0.750632" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node10}" distance="0.739811" description="" id="Point03" target="$fwd" pan="90.9967" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node10">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.48" fovmode="0">
+      <start fov="106.335" projection="4" pan="88.762" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:39" tags="ВАЙТ ХАУС" latitude="51.73211976" longitude="55.14151636" heading="-72.48" source="" comment="" copyright="" info="" nodeid="node10" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.852127" y_floorplan_percent="56.7282" x="0.448036" x_floorplan_percent="55.2966"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node9}" distance="0.739811" description="" id="Point01" target="$fwd" pan="-178.983" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node12}" distance="1.28326" description="" id="Point02" target="$fwd" pan="32.0224" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node11}" distance="2.21319" description="" id="Point03" target="$fwd" pan="91.1824" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node11">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="16.79" fovmode="0">
+      <start fov="110.933" projection="4" pan="88.668" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:40" tags="ВАЙТ ХАУС" latitude="51.73210066" longitude="55.14150732" heading="16.79" source="" comment="" copyright="" info="" nodeid="node11" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.911264" y_floorplan_percent="60.6651" x="0.430698" x_floorplan_percent="53.1568"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node10}" distance="2.21319" description="" id="Point01" target="$fwd" pan="0.452442" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node12">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.42" fovmode="0">
+      <start fov="120" projection="4" pan="90.4495" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:41" tags="ВАЙТ ХАУС" latitude="51.73211687" longitude="55.14149832" heading="-72.42" source="" comment="" copyright="" info="" nodeid="node12" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.861053" y_floorplan_percent="57.3224" x="0.413446" x_floorplan_percent="51.0275"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node10}" distance="1.28326" description="" id="Point01" target="$fwd" pan="-147.918" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node13}" distance="1.84838" description="" id="Point02" target="$fwd" pan="57.6477" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node13">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="197.61" fovmode="0">
+      <start fov="106.335" projection="4" pan="92.6199" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:43" tags="ВАЙТ ХАУС" latitude="51.73210617" longitude="55.14147778" heading="197.61" source="" comment="" copyright="" info="" nodeid="node13" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.894184" y_floorplan_percent="59.528" x="0.37405" x_floorplan_percent="46.1653"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node12}" distance="1.84838" description="" id="Point01" target="$fwd" pan="147.678" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node14">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="102.37" fovmode="0">
+      <start fov="120" projection="4" pan="98.5428" tilt="-0.0271399"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:43" tags="ВАЙТ ХАУС" latitude="51.73213528" longitude="55.14153512" heading="102.37" source="" comment="" copyright="" info="" nodeid="node14" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.804062" y_floorplan_percent="53.5284" x="0.483999" x_floorplan_percent="59.7352"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node9}" distance="2.02167" description="" id="Point01" target="$fwd" pan="265.621" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node15}" distance="0.659712" description="" id="Point02" target="$fwd" pan="176.624" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node25}" distance="2.06257" description="" id="Point03" target="$fwd" pan="-4.03905" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node15">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="106.68" fovmode="0">
+      <start fov="106.335" projection="4" pan="-88.2165" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:44" tags="ВАЙТ ХАУС" latitude="51.73213689" longitude="55.14152590" heading="106.68" source="" comment="" copyright="" info="" nodeid="node15" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.799084" y_floorplan_percent="53.197" x="0.466318" x_floorplan_percent="57.553"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node14}" distance="0.659712" description="" id="Point01" target="$fwd" pan="0.934392" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node19}" distance="1.5185" description="" id="Point02" target="$fwd" pan="190.965" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node16}" distance="0.295538" description="" id="Point03" target="$fwd" pan="270.303" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node27}" distance="1.9853" description="" id="Point04" target="$fwd" pan="61.7487" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node21}" distance="2.49296" description="" id="Point05" target="$fwd" pan="127.252" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node16">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="106.68" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-91.1785" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:44" tags="ВАЙТ ХАУС" latitude="51.73213434" longitude="55.14152469" heading="106.68" source="" comment="" copyright="" info="" nodeid="node16" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.80698" y_floorplan_percent="53.7226" x="0.464001" x_floorplan_percent="57.2669"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node15}" distance="0.295538" description="" id="Point01" target="$fwd" pan="90.3029" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node17}" distance="0.24295" description="" id="Point02" target="$fwd" pan="268.853" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node17">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="106.68" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-88.1115" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:44" tags="ВАЙТ ХАУС" latitude="51.73213226" longitude="55.14152361" heading="106.68" source="" comment="" copyright="" info="" nodeid="node17" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.813417" y_floorplan_percent="54.1512" x="0.461941" x_floorplan_percent="57.0127"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node16}" distance="0.24295" description="" id="Point01" target="$fwd" pan="88.8533" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node18}" distance="0.23162" description="" id="Point02" target="$fwd" pan="270.45" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node18">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="106.68" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-88.311" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:45" tags="ВАЙТ ХАУС" latitude="51.73213026" longitude="55.14152267" heading="106.68" source="" comment="" copyright="" info="" nodeid="node18" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.819597" y_floorplan_percent="54.5626" x="0.460138" x_floorplan_percent="56.7903"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node17}" distance="0.23162" description="" id="Point01" target="$fwd" pan="90.4503" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node19">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.46" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-89.288" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:45" tags="ВАЙТ ХАУС" latitude="51.73213825" longitude="55.14150396" heading="107.46" source="" comment="" copyright="" info="" nodeid="node19" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.794878" y_floorplan_percent="52.917" x="0.424261" x_floorplan_percent="52.3623"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node15}" distance="1.5185" description="" id="Point01" target="$fwd" pan="11.7445" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node20}" distance="0.716065" description="" id="Point02" target="$fwd" pan="181.969" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node21}" distance="2.27323" description="" id="Point03" target="$fwd" pan="91.2405" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node20">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="90.8731" projection="4" pan="-88.2171" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:46" tags="ВАЙТ ХАУС" latitude="51.73213997" longitude="55.14149394" heading="17.5" source="" comment="" copyright="" info="" nodeid="node20" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.789557" y_floorplan_percent="52.5627" x="0.405035" x_floorplan_percent="49.9894"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node19}" distance="0.716065" description="" id="Point01" target="$fwd" pan="-87.9913" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node21">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-162.62" fovmode="0">
+      <start fov="106.335" projection="4" pan="91.6713" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:48" tags="ВАЙТ ХАУС" latitude="51.73215788" longitude="55.14151318" heading="-162.62" source="" comment="" copyright="" info="" nodeid="node21" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.73411" y_floorplan_percent="48.8715" x="0.441942" x_floorplan_percent="54.5445"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node19}" distance="2.27323" description="" id="Point01" target="$fwd" pan="1.16046" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node27}" distance="2.46007" description="" id="Point02" target="$fwd" pan="-274.794" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node22}" distance="2.59005" description="" id="Point03" target="$fwd" pan="-238.861" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node15}" distance="2.49296" description="" id="Point04" target="$fwd" pan="-322.048" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node22">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-74.44" fovmode="0">
+      <start fov="106.335" projection="4" pan="88.5008" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:48" tags="ВАЙТ ХАУС" latitude="51.73216342" longitude="55.14154971" heading="-74.44" source="" comment="" copyright="" info="" nodeid="node22" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.716944" y_floorplan_percent="47.7287" x="0.51198" x_floorplan_percent="63.1886"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node46}" distance="1.27364" description="" id="Point01" target="$fwd" pan="-90.4475" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node21}" distance="2.59005" description="" id="Point02" target="$fwd" pan="29.3192" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node23}" distance="2.00553" description="" id="Point03" target="$fwd" pan="-189.361" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node27}" distance="1.56267" description="" id="Point04" target="$fwd" pan="96.8147" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node23">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="110.933" projection="4" pan="177.759" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:49" tags="ВАЙТ ХАУС" latitude="51.73215582" longitude="55.14157612" heading="17.5" source="" comment="" copyright="" info="" nodeid="node23" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.740461" y_floorplan_percent="49.2943" x="0.56262" x_floorplan_percent="69.4386"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node22}" distance="2.00553" description="" id="Point01" target="$fwd" pan="82.5785" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node24}" distance="1.52087" description="" id="Point02" target="$fwd" pan="181.384" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node26}" distance="0.819653" description="" id="Point03" target="$fwd" pan="-88.1622" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node24">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="87.5764" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:50" tags="ВАЙТ ХАУС" latitude="51.73214268" longitude="55.14156999" heading="17.5" source="" comment="" copyright="" info="" nodeid="node24" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.781145" y_floorplan_percent="52.0027" x="0.550861" x_floorplan_percent="67.9873"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node25}" distance="1.46773" description="" id="Point01" target="$fwd" pan="180.756" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node27}" distance="1.80301" description="" id="Point02" target="$fwd" pan="82.5105" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node23}" distance="1.52087" description="" id="Point03" target="$fwd" pan="1.38439" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node25">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="19.02" fovmode="0">
+      <start fov="106.335" projection="4" pan="1.11796" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:51" tags="ВАЙТ ХАУС" latitude="51.73213004" longitude="55.14156385" heading="19.02" source="" comment="" copyright="" info="" nodeid="node25" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.820284" y_floorplan_percent="54.6083" x="0.539103" x_floorplan_percent="66.536"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node14}" distance="2.06257" description="" id="Point01" target="$fwd" pan="92.6109" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node24}" distance="1.46773" description="" id="Point02" target="$fwd" pan="2.2761" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node26">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-73.69" fovmode="0">
+      <start fov="98.3008" projection="4" pan="89.5917" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:52" tags="ВАЙТ ХАУС" latitude="51.73215383" longitude="55.14158758" heading="-73.69" source="" comment="" copyright="" info="" nodeid="node26" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.746641" y_floorplan_percent="49.7057" x="0.584593" x_floorplan_percent="72.1504"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node23}" distance="0.819653" description="" id="Point01" target="$fwd" pan="0.64779" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node28}" distance="4.75658" description="" id="Point02" target="$fwd" pan="89.7378" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node27">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.85" fovmode="0">
+      <start fov="106.335" projection="4" pan="-3.07683" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 14:53" tags="ВАЙТ ХАУС" latitude="51.73214953" longitude="55.14154626" heading="-72.85" source="" comment="" copyright="" info="" nodeid="node27" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.759945" y_floorplan_percent="50.5914" x="0.505371" x_floorplan_percent="62.3729"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node21}" distance="2.46007" description="" id="Point01" target="$fwd" pan="-5.02392" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node22}" distance="1.56267" description="" id="Point02" target="$fwd" pan="-81.5953" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node24}" distance="1.80301" description="" id="Point03" target="$fwd" pan="-187.839" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node15}" distance="1.9853" description="" id="Point04" target="$fwd" pan="62.2187" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node28">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="15.37" fovmode="0">
+      <start fov="106.335" projection="4" pan="-1.79022" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="2" description="" datetime="19.11.2026 14:55" tags="ВАЙТ ХАУС" latitude="51.73211283" longitude="55.14156788" heading="15.37" source="" comment="" copyright="" info="" nodeid="node28" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.873585" y_floorplan_percent="58.1567" x="0.546827" x_floorplan_percent="67.4894"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node26}" distance="4.75658" description="" id="Point01" target="$fwd" pan="-1.20219" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node29}" distance="2.13223" description="" id="Point02" target="$fwd" pan="89.3561" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node29">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="-2.43255" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 14:56" tags="ВАЙТ ХАУС" latitude="51.73211812" longitude="55.14153812" heading="17.5" source="" comment="" copyright="" info="" nodeid="node29" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.857191" y_floorplan_percent="57.0653" x="0.48975" x_floorplan_percent="60.4449"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node28}" distance="2.13223" description="" id="Point01" target="$fwd" pan="-88.5139" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node32}" distance="0.746099" description="" id="Point02" target="$fwd" pan="176.401" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node30}" distance="1.53835" description="" id="Point03" target="$fwd" pan="84.7501" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node30">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.32" fovmode="0">
+      <start fov="98.3008" projection="4" pan="95.7614" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 14:57" tags="ВАЙТ ХАУС" latitude="51.73212347" longitude="55.14151752" heading="107.32" source="" comment="" copyright="" info="" nodeid="node30" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.840626" y_floorplan_percent="55.9625" x="0.450268" x_floorplan_percent="55.572"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node29}" distance="1.53835" description="" id="Point01" target="$fwd" pan="-5.42986" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node31}" distance="0.93781" description="" id="Point02" target="$fwd" pan="216.135" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node38}" distance="0.910578" description="" id="Point03" target="$fwd" pan="278.401" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node31">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.62" fovmode="0">
+      <start fov="98.3008" projection="4" pan="92.1059" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 14:58" tags="ВАЙТ ХАУС" latitude="51.73212075" longitude="55.14150463" heading="107.62" source="" comment="" copyright="" info="" nodeid="node31" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.849037" y_floorplan_percent="56.5225" x="0.425549" x_floorplan_percent="52.5212"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node30}" distance="0.93781" description="" id="Point01" target="$fwd" pan="36.4346" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node38}" distance="0.955952" description="" id="Point02" target="$fwd" pan="-21.0351" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node32">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.94" fovmode="0">
+      <start fov="98.3008" projection="4" pan="-92.3595" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 14:59" tags="ВАЙТ ХАУС" latitude="51.73211186" longitude="55.14153422" heading="-72.94" source="" comment="" copyright="" info="" nodeid="node32" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.876589" y_floorplan_percent="58.3567" x="0.482283" x_floorplan_percent="59.5233"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node29}" distance="0.746099" description="" id="Point01" target="$fwd" pan="-94.0391" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node38}" distance="1.34928" description="" id="Point02" target="$fwd" pan="0.196949" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node33}" distance="1.65937" description="" id="Point03" target="$fwd" pan="-179.126" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node34}" distance="1.59431" description="" id="Point04" target="$fwd" pan="90.3149" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node33">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-162.35" fovmode="0">
+      <start fov="106.335" projection="4" pan="-177.471" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 14:59" tags="ВАЙТ ХАУС" latitude="51.73210770" longitude="55.14155736" heading="-162.35" source="" comment="" copyright="" info="" nodeid="node33" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.889463" y_floorplan_percent="59.2138" x="0.526657" x_floorplan_percent="65"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node32}" distance="1.65937" description="" id="Point01" target="$fwd" pan="-88.5364" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node34">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-74.32" fovmode="0">
+      <start fov="120" projection="4" pan="88.9101" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:01" tags="ВАЙТ ХАУС" latitude="51.73209813" longitude="55.14152755" heading="-74.32" source="" comment="" copyright="" info="" nodeid="node34" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.919075" y_floorplan_percent="61.1851" x="0.469494" x_floorplan_percent="57.9449"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node32}" distance="1.59431" description="" id="Point01" target="$fwd" pan="-91.0651" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node36}" distance="1.41988" description="" id="Point02" target="$fwd" pan="89.2835" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node35}" distance="1.64643" description="" id="Point03" target="$fwd" pan="-189.587" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node35">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.47" fovmode="0">
+      <start fov="120" projection="4" pan="94.376" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:01" tags="ВАЙТ ХАУС" latitude="51.73209181" longitude="55.14154917" heading="-72.47" source="" comment="" copyright="" info="" nodeid="node35" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.938644" y_floorplan_percent="62.4879" x="0.51095" x_floorplan_percent="63.0614"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node34}" distance="1.64643" description="" id="Point01" target="$fwd" pan="-7.73685" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node36}" distance="2.00146" description="" id="Point02" target="$fwd" pan="36.7655" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node36">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node36/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-159.77" fovmode="0">
+      <start fov="106.335" projection="4" pan="93.9024" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:02" tags="ВАЙТ ХАУС" latitude="51.73208588" longitude="55.14152173" heading="-159.77" source="" comment="" copyright="" info="" nodeid="node36" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.957012" y_floorplan_percent="63.7106" x="0.458336" x_floorplan_percent="56.5678"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node34}" distance="1.41988" description="" id="Point01" target="$fwd" pan="-176.166" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node35}" distance="2.00146" description="" id="Point02" target="$fwd" pan="-230.534" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node37}" distance="1.82126" description="" id="Point03" target="$fwd" pan="-306.856" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node37">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node37/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.57" fovmode="0">
+      <start fov="120" projection="4" pan="90.0742" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:03" tags="ВАЙТ ХАУС" latitude="51.73207213" longitude="55.14153610" heading="107.57" source="" comment="" copyright="" info="" nodeid="node37" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.999584" y_floorplan_percent="66.5448" x="0.485888" x_floorplan_percent="59.9682"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node36}" distance="1.82126" description="" id="Point01" target="$fwd" pan="140.484" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node38">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node38/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-81.66" fovmode="0">
+      <start fov="115.027" projection="4" pan="-100.833" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:04" tags="ВАЙТ ХАУС" latitude="51.73211538" longitude="55.14151547" heading="-81.66" source="" comment="" copyright="" info="" nodeid="node38" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.865688" y_floorplan_percent="57.631" x="0.44632" x_floorplan_percent="55.0847"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node32}" distance="1.34928" description="" id="Point01" target="$fwd" pan="-188.523" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node30}" distance="0.910578" description="" id="Point02" target="$fwd" pan="-90.5792" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node31}" distance="0.955952" description="" id="Point03" target="$fwd" pan="-30.3151" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node39}" distance="1.80709" description="" id="Point04" target="$fwd" pan="82.1872" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node39">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node39/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-66.57" fovmode="0">
+      <start fov="115.027" projection="4" pan="96.3548" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:04" tags="ВАЙТ ХАУС" latitude="51.73209977" longitude="55.14150817" heading="-66.57" source="" comment="" copyright="" info="" nodeid="node39" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.914011" y_floorplan_percent="60.848" x="0.432329" x_floorplan_percent="53.3581"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node38}" distance="1.80709" description="" id="Point01" target="$fwd" pan="-82.7228" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node40}" distance="1.864" description="" id="Point02" target="$fwd" pan="9.94171" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node41}" distance="1.21311" description="" id="Point03" target="$fwd" pan="96.7365" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node40">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node40/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.54" fovmode="0">
+      <start fov="115.027" projection="4" pan="90.4438" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:05" tags="ВАЙТ ХАУС" latitude="51.73210368" longitude="55.14148185" heading="-72.54" source="" comment="" copyright="" info="" nodeid="node40" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.901909" y_floorplan_percent="60.0423" x="0.381861" x_floorplan_percent="47.1292"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node39}" distance="1.864" description="" id="Point01" target="$fwd" pan="-176.028" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node41">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node41/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="96.2651" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:06" tags="ВАЙТ ХАУС" latitude="51.73208932" longitude="55.14150311" heading="17.5" source="" comment="" copyright="" info="" nodeid="node41" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.946369" y_floorplan_percent="63.0021" x="0.42263" x_floorplan_percent="52.161"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node39}" distance="1.21311" description="" id="Point01" target="$fwd" pan="0.806507" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node42}" distance="1.90739" description="" id="Point02" target="$fwd" pan="128.94" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node42">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node42/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="107.57" fovmode="0">
+      <start fov="115.027" projection="4" pan="91.1039" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="3" description="" datetime="19.11.2026 15:08" tags="ВАЙТ ХАУС" latitude="51.73208305" longitude="55.14147733" heading="107.57" source="" comment="" copyright="" info="" nodeid="node42" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.965767" y_floorplan_percent="64.2935" x="0.373192" x_floorplan_percent="46.0593"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node41}" distance="1.90739" description="" id="Point01" target="$fwd" pan="39.0097" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node43">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node43/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="15.86" fovmode="0">
+      <start fov="115.027" projection="4" pan="88.8921" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:13" tags="ВАЙТ ХАУС" latitude="51.73208979" longitude="55.14156672" heading="15.86" source="" comment="" copyright="" info="" nodeid="node43" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.94491" y_floorplan_percent="62.905" x="0.544596" x_floorplan_percent="67.214"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node1}" distance="1.4616" description="" id="Point01" target="$fwd" pan="89.5565" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node44}" distance="1.86721" description="" id="Point02" target="$fwd" pan="-0.528589" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node44">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node44/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.55" fovmode="0">
+      <start fov="115.027" projection="4" pan="91.5772" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:14" tags="ВАЙТ ХАУС" latitude="51.73210590" longitude="55.14157437" heading="-72.55" source="" comment="" copyright="" info="" nodeid="node44" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.895042" y_floorplan_percent="59.5852" x="0.559273" x_floorplan_percent="69.0254"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node43}" distance="1.86721" description="" id="Point01" target="$fwd" pan="91.0614" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node52}" distance="14.5559" description="" id="Point02" target="$fwd" pan="-89.1631" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node45">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node45/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.22" fovmode="0">
+      <start fov="120" projection="4" pan="91.0526" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:17" tags="ВАЙТ ХАУС" latitude="51.73219297" longitude="55.14156367" heading="-72.22" source="" comment="" copyright="" info="" nodeid="node45" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.625448" y_floorplan_percent="41.6376" x="0.538759" x_floorplan_percent="66.4936"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node51}" distance="5.49048" description="" id="Point01" target="$fwd" pan="-88.8975" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node48}" distance="4.1754" description="" id="Point02" target="$fwd" pan="1.3036" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node52}" distance="6.49607" description="" id="Point03" target="$fwd" pan="-121.165" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node46}" distance="2.14995" description="" id="Point04" target="$fwd" pan="91.2927" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node46">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node46/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-75.52" fovmode="0">
+      <start fov="115.027" projection="4" pan="89.4014" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:17" tags="ВАЙТ ХАУС" latitude="51.73217443" longitude="55.14155481" heading="-75.52" source="" comment="" copyright="" info="" nodeid="node46" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.682869" y_floorplan_percent="45.4603" x="0.521765" x_floorplan_percent="64.3962"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node45}" distance="2.14995" description="" id="Point01" target="$fwd" pan="-92.0073" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node22}" distance="1.27364" description="" id="Point02" target="$fwd" pan="88.4725" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node48">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node48/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-73.58" fovmode="0">
+      <start fov="115.027" projection="4" pan="179.846" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:20" tags="ВАЙТ ХАУС" latitude="51.73220362" longitude="55.14150553" heading="-73.58" source="" comment="" copyright="" info="" nodeid="node48" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.592489" y_floorplan_percent="39.4435" x="0.427265" x_floorplan_percent="52.7331"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node49}" distance="5.50797" description="" id="Point01" target="$fwd" pan="-90.0984" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node45}" distance="4.1754" description="" id="Point02" target="$fwd" pan="-180.056" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node57}" distance="8.77357" description="" id="Point03" target="$fwd" pan="72.5068" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node49">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node49/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-71.2" fovmode="0">
+      <start fov="115.027" projection="4" pan="93.722" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:22" tags="ВАЙТ ХАУС" latitude="51.73225111" longitude="55.14152827" heading="-71.2" source="" comment="" copyright="" info="" nodeid="node49" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.445461" y_floorplan_percent="29.6554" x="0.470867" x_floorplan_percent="58.1144"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node51}" distance="4.19067" description="" id="Point01" target="$fwd" pan="-177.916" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node48}" distance="5.50797" description="" id="Point02" target="$fwd" pan="92.2816" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node50}" distance="5.23186" description="" id="Point03" target="$fwd" pan="-0.886134" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node50">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node50/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.53" fovmode="0">
+      <start fov="120" projection="4" pan="92.4105" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:23" tags="ВАЙТ ХАУС" latitude="51.73226696" longitude="55.14145674" heading="-72.53" source="" comment="" copyright="" info="" nodeid="node50" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.396366" y_floorplan_percent="26.3871" x="0.33371" x_floorplan_percent="41.1864"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node49}" distance="5.23186" description="" id="Point01" target="$fwd" pan="-182.216" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node51">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node51/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="292.3" fovmode="0">
+      <start fov="106.335" projection="4" pan="98.9283" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:25" tags="ВАЙТ ХАУС" latitude="51.73224027" longitude="55.14158655" heading="292.3" source="" comment="" copyright="" info="" nodeid="node51" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.479021" y_floorplan_percent="31.8896" x="0.582619" x_floorplan_percent="71.9068"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node52}" distance="3.46803" description="" id="Point01" target="$fwd" pan="185.662" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node49}" distance="4.19067" description="" id="Point02" target="$fwd" pan="365.584" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node45}" distance="5.49048" description="" id="Point03" target="$fwd" pan="455.622" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node52">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node52/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-72.51" fovmode="0">
+      <start fov="98.3008" projection="4" pan="90.586" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:25" tags="ВАЙТ ХАУС" latitude="51.73223134" longitude="55.14163480" heading="-72.51" source="" comment="" copyright="" info="" nodeid="node52" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.506659" y_floorplan_percent="33.7295" x="0.675144" x_floorplan_percent="83.3263"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node44}" distance="14.5559" description="" id="Point01" target="$fwd" pan="90.8768" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node51}" distance="3.46803" description="" id="Point02" target="$fwd" pan="0.852162" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node53}" distance="1.8204" description="" id="Point03" target="$fwd" pan="-179.048" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node45}" distance="6.49607" description="" id="Point04" target="$fwd" pan="58.5454" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node53">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node53/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="106.335" projection="4" pan="90.6766" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:26" tags="ВАЙТ ХАУС" latitude="51.73222668" longitude="55.14166014" heading="17.5" source="" comment="" copyright="" info="" nodeid="node53" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.521078" y_floorplan_percent="34.6894" x="0.723724" x_floorplan_percent="89.322"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node52}" distance="1.8204" description="" id="Point01" target="$fwd" pan="90.9623" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node54}" distance="1.90064" description="" id="Point02" target="$fwd" pan="-89.0886" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node54">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node54/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="17.5" fovmode="0">
+      <start fov="115.027" projection="4" pan="91.5476" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:27" tags="ВАЙТ ХАУС" latitude="51.73222180" longitude="55.14168659" heading="17.5" source="" comment="" copyright="" info="" nodeid="node54" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.536184" y_floorplan_percent="35.6951" x="0.77445" x_floorplan_percent="95.5826"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node53}" distance="1.90064" description="" id="Point01" target="$fwd" pan="90.9113" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node55}" distance="10.4693" description="" id="Point02" target="$fwd" pan="184.259" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node55">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node55/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="19.75" fovmode="0">
+      <start fov="120" projection="4" pan="7.54901" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:28" tags="ВАЙТ ХАУС" latitude="51.73213015" longitude="55.14165177" heading="19.75" source="" comment="" copyright="" info="" nodeid="node55" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.819941" y_floorplan_percent="54.5855" x="0.707674" x_floorplan_percent="87.3411"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node54}" distance="10.4693" description="" id="Point01" target="$fwd" pan="6.50911" skinid="ht_node" title="White house" tilt="0"/>
+      <hotspot url="{node56}" distance="11.1989" description="" id="Point02" target="$fwd" pan="185.419" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node56">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node56/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="10.71" fovmode="0">
+      <start fov="110.933" projection="4" pan="-4.01925" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:29" tags="ВАЙТ ХАУС" latitude="51.73203257" longitude="55.14161152" heading="10.71" source="" comment="" copyright="" info="" nodeid="node56" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-1.12206" y_floorplan_percent="74.6986" x="0.630512" x_floorplan_percent="77.8178"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node55}" distance="11.1989" description="" id="Point01" target="$fwd" pan="-3.62063" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node57">
+    <input levelbiashidpi="1.000" width="1944" levelingpitch="0" levelingroll="0" leveltileurl="tiles/node57/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" leveltilesize="510" height="1944" levelbias="0.400">
+      <level preload="0" width="1944" predecode="0" height="1944"/>
+      <level preload="0" width="972" predecode="0" height="972"/>
+      <level preload="1" width="486" predecode="1" height="486"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-169.19" fovmode="0">
+      <start fov="120" projection="4" pan="86.2788" tilt="0"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="270" fovfisheye="360" fov="120" scaletofit="1" pan="360" tilt="90"/>
+    </view>
+    <userdata customnodeid="" altitude="0" description="" datetime="19.11.2026 15:30" tags="ВАЙТ ХАУС" latitude="51.73213814" longitude="55.14143445" heading="-169.19" source="" comment="" copyright="" info="" nodeid="node57" title="White house" author="">
+      <mapcoords mapid="FloorPlan01" y="-0.795221" y_floorplan_percent="52.9398" x="0.290966" x_floorplan_percent="35.911"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="0">
+      <label textalpha="1" wordwrap="1" width="180" enabled="1" bordercolor="0x000000" borderalpha="1" backgroundcolor="0xffffff" border="0" background="0" height="0" textcolor="0x000000" backgroundalpha="1" borderradius="1"/>
+      <polystyle mode="0" handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot url="{node48}" distance="8.77357" description="" id="Point01" target="$fwd" pan="-203.103" skinid="ht_node" title="White house" tilt="0"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" blendtime="1" zoomin="0" type="crossdissolve" enabled="1" softedge="0" zoomspeed="2" zoomfov="20" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboard="0" invertcontrol="1" lockedwheel="0" hideabout="1" contextfullscreen="1" invertwheel="0" sensitivity="8" lockedkeyboardzoom="0" dblclickfullscreen="0" lockedmouse="0" speedwheel="1" contextprojections="0" simulatemass="1" rubberband="0"/>
+  </panorama>
+  <masternode>
+    <userdata customnodeid="" description="" datetime="" tags="" latitude="" longitude="" heading="0" source="" comment="" copyright="" info="" nodeid="master" title="" author=""/>
+  </masternode>
+  <map transparent="0" zoomlevels="1" width="9440" type="file" tileformat="jpg" floorplannorth="0" id="FloorPlan01" title="" height="17501" bgcolor="rgba(255, 255, 255, 1)"/>
+</tour>
